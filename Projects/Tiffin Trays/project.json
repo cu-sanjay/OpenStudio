@@ -1,0 +1,15 @@
+{
+  "title": "Tiffin Trays",
+  "description": "An offline Hindi and English maths activity that compares serving one whole tray of idlis with serving one idli from every tray.",
+  "author": {
+    "name": "ModuMath",
+    "github": "lmo0317"
+  },
+  "tags": [
+    "math",
+    "education",
+    "hindi",
+    "vanilla-js"
+  ],
+  "entry": "index.html"
+}
